@@ -137,8 +137,8 @@ Current Phase: Product Discovery
 
 Completed: PM-001 Repository Setup, PM-002 Balthasar Protocol Setup, and PM-003 Workbench Documentation Setup.
 
-Current Focus: Begin DISC-001 Product Vision and Project Charter.
+Current Focus: Continue DISC-001 Product Vision and Project Charter, focusing on business objectives, initial target market, and preparation/review of Product_Charter.md.
 
-Next Recommended Task: Define and document the ColdBiz product vision, business objectives, and initial target market in Product_Charter.md. Obtain project owner approval before proceeding to DISC-002.
+Next Recommended Task: Complete the remaining DISC-001 items and obtain project owner approval for Product_Charter.md before proceeding to DISC-002.
 
 Product Discovery must not be considered completed until its required deliverables have been reviewed and approved.
