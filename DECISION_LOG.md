@@ -1,0 +1,34 @@
+# COLDBIZ DECISION LOG
+
+Dokumen ini mencatat keputusan penting dalam pengembangan proyek.
+
+## DEC-001 — Product Target Market
+
+- Status: Accepted
+- Date: 2026-12-28
+- Decision: Produk ditujukan untuk UMKM Food & Beverage (F&B).
+- Reason: Memperluas cakupan penggunaan dari usaha minuman dingin menjadi usaha makanan dan minuman.
+
+## DEC-002 — Product Name
+
+- Status: Deferred
+- Date: 2026-12-28
+- Decision: Nama ColdBiz digunakan sebagai working title.
+- Reason: Nama final akan ditentukan setelah aplikasi berhasil berjalan dan konsep produk semakin matang.
+
+## DEC-003 — Application Platform
+
+- Status: Accepted
+- Decision: Aplikasi dikembangkan sebagai web-based SaaS yang menggunakan internet.
+- Reason: Memungkinkan pengguna mengakses sistem melalui browser dan data dikelola secara terpusat.
+
+## DEC-004 — Technology Stack
+
+- Status: Proposed
+- Decision:
+  - Backend: Laravel
+  - Frontend: Blade, Bootstrap, JavaScript
+  - Database: MySQL
+  - Local Development: Laragon
+  - Code Editor: Visual Studio Code
+- Reason: Menjadi rencana teknologi awal. Detail teknis dapat dievaluasi selama tahap arsitektur sistem.
