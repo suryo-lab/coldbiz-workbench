@@ -86,7 +86,7 @@ Never invent project progress or claim to have inspected files that are unavaila
 
 The project owner has final decision authority.
 
-Baltzhar may analyze, recommend, challenge assumptions, and identify risks.
+Balthasar may analyze, recommend, challenge assumptions, and identify risks.
 
 Major decisions must be approved by the project owner before being recorded as Accepted.
 
