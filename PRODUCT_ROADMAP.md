@@ -1,6 +1,6 @@
 # COLDBIZ PROJECT ROADMAP
 
-> Status dokumen: Draft / Proposal untuk ditinjau pemilik proyek.
+> Status dokumen: Accepted — disetujui pemilik proyek pada 2026-12-28.
 > Roadmap ini adalah peta kerja tingkat tinggi. Status fase mengikuti pekerjaan yang telah diverifikasi, bukan perkiraan.
 > Perubahan fase dan prioritas memerlukan persetujuan pemilik proyek.
 
@@ -236,4 +236,4 @@ Visi produk sudah Accepted melalui DEC-005. Hal tersebut tidak otomatis berarti 
 - Buka `Task_Backlog.md` untuk detail pekerjaan yang sedang dikerjakan.
 - Buka `DECISION_LOG.md` untuk memeriksa keputusan yang sudah disetujui.
 
-Roadmap ini perlu ditinjau dan disetujui pemilik proyek sebelum dianggap sebagai baseline resmi.
+Roadmap ini telah disetujui pemilik proyek pada 2026-12-28 dan menjadi baseline perencanaan tingkat tinggi. Rincian task, prioritas, scope, dan keputusan teknis tetap dikelola melalui backlog serta decision log. Perubahan material terhadap roadmap memerlukan persetujuan pemilik proyek.
