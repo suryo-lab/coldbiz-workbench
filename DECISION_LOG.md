@@ -32,3 +32,11 @@ Dokumen ini mencatat keputusan penting dalam pengembangan proyek.
   - Local Development: Laragon
   - Code Editor: Visual Studio Code
 - Reason: Menjadi rencana teknologi awal. Detail teknis dapat dievaluasi selama tahap arsitektur sistem.
+
+## DEC-005 — Product Vision
+
+- Status: Accepted
+- Date: 2026-12-28
+- Decision: ColdBiz diarahkan menjadi platform SaaS terpadu untuk membantu UMKM Food & Beverage mengelola operasional bisnis dan mengambil keputusan bisnis berdasarkan data, bukan hanya sebagai aplikasi POS.
+- Scope Direction: Visi mencakup pengelolaan penjualan, produk, resep, persediaan, biaya produksi, keuangan, analitik, dan forecasting. Prioritas MVP dan rincian implementasi akan ditentukan melalui proses discovery berikutnya.
+- Reason: Memberikan nilai yang lebih luas daripada fungsi kasir, dengan mendukung pengelolaan operasional dan pengambilan keputusan bisnis.
