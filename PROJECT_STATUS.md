@@ -12,7 +12,7 @@
 
 ## 2. Project Vision
 
-ColdBiz is a web-based business management platform designed to help small and medium-sized food and beverage businesses manage sales, products, recipes, inventory, production costs, and financial performance.
+Accepted Vision (DEC-005): ColdBiz diarahkan menjadi platform SaaS terpadu untuk membantu UMKM Food & Beverage mengelola operasional bisnis dan mengambil keputusan bisnis berdasarkan data, bukan hanya sebagai aplikasi POS.
 
 ## 3. Target Business Segments
 
@@ -36,12 +36,19 @@ ColdBiz is a web-based business management platform designed to help small and m
 
 ## 5. Development Phases
 
+Mengacu pada PRODUCT_ROADMAP.md (DEC-006 — Accepted):
+0. Project Setup & Governance
 1. Product Discovery
-2. Business and System Architecture
-3. UI/UX Design
-4. MVP Development
-5. Intelligence and Forecasting
-6. Commercial Release
+2. Product Requirements & Business Process
+3. System Architecture & Database Design
+4. UI/UX Design
+5. MVP Development
+6. Testing & Quality Assurance
+7. Pilot, Deployment & Evaluation
+8. Analytics & Forecasting
+9. Commercial Readiness & Iteration
+
+Detail pekerjaan dan status aktual mengikuti Task_Backlog.md.
 
 ## 6. Technology Plan
 
@@ -66,7 +73,11 @@ ColdBiz is a web-based business management platform designed to help small and m
 
 ## 8. Current Task
 
-Begin DISC-001 — Product Vision and Project Charter.
+Continue DISC-001 — Product Vision and Project Charter.
+
+Current Phase: Phase 1 — Product Discovery.
+Remaining focus: define business objectives, clarify the initial target market, prepare Product_Charter.md, and obtain owner approval.
+Approved roadmap baseline: PRODUCT_ROADMAP.md (DEC-006).
 
 ## 9. Working Rules
 
