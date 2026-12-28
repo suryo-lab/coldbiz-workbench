@@ -91,7 +91,7 @@ Example: DISC-001
 
 - Phase: Product Discovery
 - Priority: High
-- Status: Not Started
+- Status: In Progress
 - Deliverable: Product_Charter.md
 - Acceptance Criteria:
   - Product vision is documented.
