@@ -61,11 +61,12 @@ ColdBiz is a web-based business management platform designed to help small and m
 - [x] Repository opened in VS Code
 - [x] Core Workbench documents created (PROJECT_STATUS.md, DECISION_LOG.md, BALTHASAR_PROTOCOL.md, Task_Backlog.md)
 - [x] Initial Workbench folder structure created
+- [x] Workbench documentation setup completed
 - [ ] Product Discovery started
 
 ## 8. Current Task
 
-Complete the final review of the Workbench documentation setup, then begin Product Discovery.
+Begin DISC-001 — Product Vision and Project Charter.
 
 ## 9. Working Rules
 
