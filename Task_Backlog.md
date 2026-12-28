@@ -77,13 +77,15 @@ Example: DISC-001
 - Phase: Project Setup
 - Priority: High
 - Status: In Progress
-- Deliverable: Initial project documentation.
+- Deliverable: Initial project documentation and Workbench directory structure.
 - Acceptance Criteria:
   - PROJECT_STATUS.md exists.
   - DECISION_LOG.md exists.
   - BALTHASAR_PROTOCOL.md exists.
   - Task_Backlog.md exists.
+  - Initial Workbench folder structure exists in the repository.
   - Initial documentation is consistent.
+  - Final review is completed and approved by the project owner.
 
 ### DISC-001 — Product Vision and Project Charter
 
@@ -135,8 +137,8 @@ Current Phase: Project Setup
 
 Completed: PM-001 Repository Setup and PM-002 Balthasar Protocol Setup.
 
-Current Focus: Complete PM-003 Workbench Documentation Setup by verifying consistency across the core project documents and clarifying the remaining Workbench folder-structure work.
+Current Focus: Final review of PM-003 Workbench Documentation Setup, including the core documents and initial folder structure.
 
-Next Recommended Task: Finish PM-003 review. After PM-003 is approved and completed, begin DISC-001 Product Vision and Project Charter.
+Next Recommended Task: Complete the PM-003 audit and obtain project owner approval. After PM-003 is approved and completed, begin DISC-001 Product Vision and Project Charter.
 
 Product Discovery must not be considered completed until its required deliverables have been reviewed and approved.
